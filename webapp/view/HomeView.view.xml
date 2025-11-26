@@ -1,0 +1,161 @@
+<mvc:View controllerName="zui5demo.controller.HomeView"
+   xmlns:mvc="sap.ui.core.mvc" 
+    displayBlock="true"    
+    xmlns:t="sap.ui.table"
+	xmlns:row="sap.ui.table.rowmodes"
+	xmlns:l="sap.ui.layout"    
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Page id="page1" title="{i18n>title}">
+        <content >
+            <Text text="Welcome to UI5 Page"   />
+			<Button text="Click Me "  press="onpressTest" />
+		</content>
+		</Page>
+		</mvc:View>
+
+<!--
+
+ <l:HorizontalLayout allowWrapping="true">                
+              
+                <f:SimpleForm
+                    layout="ResponsiveGridLayout"
+                    columnsXL="1"
+                    columnsL="1"
+                    columnsM="1"
+                    width="45%">
+                    
+                    <Title text="Personal Info" />
+                    <Label text="First Name" />
+                    <Input />
+                    <Label text="Last Name" />
+                    <Input />
+                </f:SimpleForm>
+           
+                <f:SimpleForm
+                    layout="ResponsiveGridLayout"
+                    columnsXL="1"
+                    columnsL="1"
+                    columnsM="1"
+                    width="45%">
+                    
+                    <Title text="Contact Info" />
+                    <Label text="Email" />
+                    <Input type="Email" />
+                    <Label text="Phone" />
+                    <Input type="Tel" />
+                </f:SimpleForm>
+
+            </l:HorizontalLayout>
+	
+
+            	<HBox class="sapUiContentPadding">     
+
+	<VBox>
+		<Toolbar class="sapUiTinyMarginTop sapUiTinyMarginBottom" width="100%">				
+			<CheckBox text="Email" id="idChkEmail" selected="false" />	
+			<Button id="aa" press="pressCheck"	/>	
+		</Toolbar>
+	</VBox>
+
+
+	<VBox class="sapUiSmallMargin">
+		<Toolbar class="sapUiTinyMarginTop sapUiTinyMarginBottom" width="100%">
+		<Label text="Product Categories:" width="8rem" />
+                <MultiComboBox
+                    selectionChange="handleSelectionChange"
+                    selectionFinish="handleSelectionFinish"
+					id= "idProdCatg"	
+                    width="350px"					
+                   >
+                   <items>
+                   
+						<core:Item text="COPIER" key="COPIER"/>
+						<core:Item text="ECR" key="ECR"/>
+                        <core:Item text="Xerox" key="Xerox"/>
+						<core:Item text="PEN" key="PEN"/>
+                        <core:Item text="ERASER" key="ERASER"/>
+						<core:Item text="COOL" key="COOL"/>
+						
+					</items>
+                </MultiComboBox>
+
+			
+		</Toolbar>	
+		<Toolbar class="sapUiTinyMarginTop sapUiTinyMarginBottom" width="100%">
+			<Label text="Active:"  width="7rem"/>				
+			<RadioButtonGroup id="idRBGActive" columns="5"    >
+				<RadioButton id="RBActive-1" text="All" />
+				<RadioButton id="RBActive-2" text="Active (Created On)" />
+				<RadioButton id="RBActive-3" text="Active (Modified On)" />
+			</RadioButtonGroup>				
+		</Toolbar>
+		<Toolbar>
+			<DatePicker
+					id="idTestDate"
+					placeholder="Test Date"
+					change="handleChange"					
+					width="8rem"
+					valueFormat="yyyyMMdd"
+					value="20251224"
+					>			
+					
+				</DatePicker>
+			<Button text="Click Me "  press="onpressDemo" />
+		</Toolbar>
+		</VBox>
+
+
+		<VBox class="sapUiSmallMargin">		
+		<Toolbar class="sapUiTinyMarginTop sapUiTinyMarginBottom" width="100%">
+			<Label text="Date:"  width="4rem"/>
+				<DatePicker
+					id="idFromDate"
+					placeholder="From Date"
+					change="handleChange"					
+					width="8rem"
+					value=""
+					/>
+				<DatePicker
+					id="idToDate"
+					placeholder="To Date"
+					change="handleChange"					
+					width="8rem"
+					value=""
+					
+					
+					>			
+					
+				</DatePicker>
+				
+		</Toolbar>
+		<Toolbar class="sapUiTinyMarginTop sapUiTinyMarginBottom" width="100%">
+			<Label text="Model:" width="4rem" />
+				<Input id="idMatNumber" value="" 
+					maxLength="18" width="12rem" 
+					showClearIcon="true" />
+				
+				<Button text="Search" width="7rem"  press="onSearchBtn" />
+		</Toolbar>
+			
+		<Toolbar>
+			<DatePicker
+				id="myDatePicker"
+				value="{path: 'viewModel>/currentDate', type: 'sap.ui.model.type.Date'}"
+				valueFormat="yyyy-MM-dd"
+				displayFormat="long" />
+				<Button press="pressSetDate"  text="Set Date11"  />
+		</Toolbar>
+
+
+
+	</VBox>
+	</HBox>
+
+	-->
+
+
+
+
+       
